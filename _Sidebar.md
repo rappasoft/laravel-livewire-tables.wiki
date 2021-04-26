@@ -7,7 +7,7 @@
     * [Advanced Example](https://github.com/rappasoft/laravel-livewire-tables/wiki/3.-Advanced-Example-Table)
   * [Making Columns](https://github.com/rappasoft/laravel-livewire-tables/wiki/4.-Making-Columns)
     * [Using the built-in searching](https://github.com/rappasoft/laravel-livewire-tables/wiki/Using-the-built-in-searching)
-    * Using the built-in sorting
+    * [Using the built-in sorting](https://github.com/rappasoft/laravel-livewire-tables/wiki/Using-the-built-in-sorting)
     * Using the built-in cell formatting
     * Misc. Column Functionality
   * The Query
