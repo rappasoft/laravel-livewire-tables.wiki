@@ -20,7 +20,7 @@
     * [Getting the selected keys](https://github.com/rappasoft/laravel-livewire-tables/wiki/Getting-the-selected-keys)
   * [Filters](https://github.com/rappasoft/laravel-livewire-tables/wiki/Filters)
     * [Creating filters](https://github.com/rappasoft/laravel-livewire-tables/wiki/Creating-filters)
-    * The search filter
+    * [The search filter](https://github.com/rappasoft/laravel-livewire-tables/wiki/The-search-filter)
     * Custom filter view
   * Customizing
     * Customizing the sort names
