@@ -18,7 +18,7 @@
     * [Creating bulk actions](https://github.com/rappasoft/laravel-livewire-tables/wiki/Creating-bulk-actions)
     * [Getting the selected rows query](https://github.com/rappasoft/laravel-livewire-tables/wiki/Getting-the-selected-rows-query)
     * [Getting the selected keys](https://github.com/rappasoft/laravel-livewire-tables/wiki/Getting-the-selected-keys)
-  * Filters
+  * [Filters](https://github.com/rappasoft/laravel-livewire-tables/wiki/Filters)
     * Creating filters
     * Applying filters
     * The search filter
