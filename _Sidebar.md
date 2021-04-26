@@ -11,7 +11,7 @@
     * [Using the built-in cell formatting](https://github.com/rappasoft/laravel-livewire-tables/wiki/Using-the-built-in-cell-formatting)
     * [Misc. Column Functionality](https://github.com/rappasoft/laravel-livewire-tables/wiki/Misc.-Column-Functionality)
   * [The Query](https://github.com/rappasoft/laravel-livewire-tables/wiki/The-Query)
-  * Custom Row View
+  * [Custom Row View](https://github.com/rappasoft/laravel-livewire-tables/wiki/Custom-Row-View)
   * Clickable Rows
   * Bulk Actions
     * Creating Bulk Actions
