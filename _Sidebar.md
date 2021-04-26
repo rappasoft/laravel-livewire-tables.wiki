@@ -1,5 +1,41 @@
+ This wiki is a work in progress, if the titles are not links then it has not yet been completed.
+
   * [Home](https://github.com/rappasoft/laravel-livewire-tables/wiki)
   * [Installation & Configuration](https://github.com/rappasoft/laravel-livewire-tables/wiki/1.-Installation-&-Configuration)
   * Usage
     * [Basic Example](https://github.com/rappasoft/laravel-livewire-tables/wiki/2.-Basic-Example-Table)
     * [Advanced Example](https://github.com/rappasoft/laravel-livewire-tables/wiki/3.-Advanced-Example-Table)
+  * Making Columns
+    * Using the built-in searching
+    * Using the built-in sorting
+    * Using the built-in cell formatting
+    * Misc. Column Functionality
+  * The Query
+  * Custom Row View
+  * Clickable Rows
+  * Bulk Actions
+    * Creating Bulk Actions
+    * Getting the selected rows query
+    * Getting the selected keys
+    * Setting a custom primary key
+  * Filters
+    * Creating Filters
+    * Applying Filters
+    * The Search Filter
+    * Custom Filter View
+  * Customizing
+    * Customizing the sort names
+    * Customizing the sort direction names
+    * Customizing the filter names
+    * Search box properties (debounce/lazy/defer)
+    * Enabling polling to refresh
+  * Display
+    * Multiple tables on a single page
+    * Show/hide the filter pills
+    * Show/hide the sorting pills
+    * Show/hide pagination
+    * Enable/disable pagination
+    * Show/hide per page
+    * Setting per page options
+    * Show/hide search box
+    * Show/hide the offline indicator
