@@ -15,14 +15,14 @@
   * [Clickable Rows](https://github.com/rappasoft/laravel-livewire-tables/wiki/Clickable-Rows)
   * Bulk Actions
     * The primary key
-    * Creating Bulk Actions
+    * Creating bulk actions
     * Getting the selected rows query
     * Getting the selected keys
   * Filters
-    * Creating Filters
-    * Applying Filters
-    * The Search Filter
-    * Custom Filter View
+    * Creating filters
+    * Applying filters
+    * The search filter
+    * Custom filter view
   * Customizing
     * Customizing the sort names
     * Customizing the sort direction names
