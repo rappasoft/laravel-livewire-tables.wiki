@@ -14,7 +14,7 @@
   * [Custom Row View](https://github.com/rappasoft/laravel-livewire-tables/wiki/Custom-Row-View)
   * [Clickable Rows](https://github.com/rappasoft/laravel-livewire-tables/wiki/Clickable-Rows)
   * Bulk Actions
-    * The primary key
+    * [The primary key](https://github.com/rappasoft/laravel-livewire-tables/wiki/The-primary-key)
     * Creating bulk actions
     * Getting the selected rows query
     * Getting the selected keys
