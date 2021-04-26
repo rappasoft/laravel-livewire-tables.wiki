@@ -12,7 +12,7 @@
     * [Misc. Column Functionality](https://github.com/rappasoft/laravel-livewire-tables/wiki/Misc.-Column-Functionality)
   * [The Query](https://github.com/rappasoft/laravel-livewire-tables/wiki/The-Query)
   * [Custom Row View](https://github.com/rappasoft/laravel-livewire-tables/wiki/Custom-Row-View)
-  * Clickable Rows
+  * [Clickable Rows](https://github.com/rappasoft/laravel-livewire-tables/wiki/Clickable-Rows)
   * Bulk Actions
     * Creating Bulk Actions
     * Getting the selected rows query
