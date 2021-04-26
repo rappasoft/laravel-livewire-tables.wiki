@@ -14,10 +14,10 @@
   * [Custom Row View](https://github.com/rappasoft/laravel-livewire-tables/wiki/Custom-Row-View)
   * [Clickable Rows](https://github.com/rappasoft/laravel-livewire-tables/wiki/Clickable-Rows)
   * Bulk Actions
+    * The primary key
     * Creating Bulk Actions
     * Getting the selected rows query
     * Getting the selected keys
-    * Setting a custom primary key
   * Filters
     * Creating Filters
     * Applying Filters
