@@ -1,0 +1,32 @@
+## Installation
+
+You can install the package via composer:
+
+``` bash
+composer require rappasoft/laravel-livewire-tables
+```
+
+## Publishing Assets
+
+Publishing assets are optional unless you want to customize this package.
+
+``` bash
+php artisan vendor:publish --provider="Rappasoft\LaravelLivewireTables\LaravelLivewireTablesServiceProvider" --tag=livewire-tables-config
+
+php artisan vendor:publish --provider="Rappasoft\LaravelLivewireTables\LaravelLivewireTablesServiceProvider" --tag=livewire-tables-views
+```
+
+The default frontend framework is Tailwind, but you also have the option to use Bootstrap 4 or Bootstrap 5 by specifying in the config file.
+
+This is the contents of the published config file:
+
+```php
+<?php
+
+return [
+    /**
+     * Options: tailwind | bootstrap-4 | bootstrap-5.
+     */
+    'theme' => 'tailwind',
+];
+```
