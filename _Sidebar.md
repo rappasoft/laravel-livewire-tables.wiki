@@ -19,8 +19,7 @@
     * [Getting the selected rows query](https://github.com/rappasoft/laravel-livewire-tables/wiki/Getting-the-selected-rows-query)
     * [Getting the selected keys](https://github.com/rappasoft/laravel-livewire-tables/wiki/Getting-the-selected-keys)
   * [Filters](https://github.com/rappasoft/laravel-livewire-tables/wiki/Filters)
-    * Creating filters
-    * Applying filters
+    * [Creating filters](https://github.com/rappasoft/laravel-livewire-tables/wiki/Creating-filters)
     * The search filter
     * Custom filter view
   * Customizing
