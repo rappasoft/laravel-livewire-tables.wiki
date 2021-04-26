@@ -3,9 +3,9 @@
   * [Home](https://github.com/rappasoft/laravel-livewire-tables/wiki)
   * [Installation & Configuration](https://github.com/rappasoft/laravel-livewire-tables/wiki/1.-Installation-&-Configuration)
   * Usage
-    * [Basic Example](https://github.com/rappasoft/laravel-livewire-tables/wiki/2.-Basic-Example-Table)
-    * [Advanced Example](https://github.com/rappasoft/laravel-livewire-tables/wiki/3.-Advanced-Example-Table)
-  * [Making Columns](https://github.com/rappasoft/laravel-livewire-tables/wiki/4.-Making-Columns)
+    * [Basic Example](https://github.com/rappasoft/laravel-livewire-tables/wiki/Basic-Example-Table)
+    * [Advanced Example](https://github.com/rappasoft/laravel-livewire-tables/wiki/Advanced-Example-Table)
+  * [Making Columns](https://github.com/rappasoft/laravel-livewire-tables/wiki/Making-Columns)
     * [Using the built-in searching](https://github.com/rappasoft/laravel-livewire-tables/wiki/Using-the-built-in-searching)
     * [Using the built-in sorting](https://github.com/rappasoft/laravel-livewire-tables/wiki/Using-the-built-in-sorting)
     * [Using the built-in cell formatting](https://github.com/rappasoft/laravel-livewire-tables/wiki/Using-the-built-in-cell-formatting)
