@@ -19,4 +19,4 @@ public function exportSelected()
 }
 ```
 
-**Note:** See 'The primary key' about where this value comes from.
+**Note:** See [The primary key](https://github.com/rappasoft/laravel-livewire-tables/wiki/The-primary-key) about where this value comes from.
