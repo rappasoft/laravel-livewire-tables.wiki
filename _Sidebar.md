@@ -29,12 +29,4 @@
     * [Search box properties (debounce/lazy/defer)](https://github.com/rappasoft/laravel-livewire-tables/wiki/Search-box-properties-(debounce-lazy-defer))
     * [Enabling polling to refresh](https://github.com/rappasoft/laravel-livewire-tables/wiki/Enabling-polling-to-refresh)
   * Display
-    * Multiple tables on a single page
-    * Show/hide the filter pills
-    * Show/hide the sorting pills
-    * Show/hide pagination
-    * Enable/disable pagination
-    * Show/hide per page
-    * Setting per page options
-    * Show/hide search box
-    * Show/hide the offline indicator
+    * [Multiple tables on a single page](https://github.com/rappasoft/laravel-livewire-tables/wiki/Multiple-tables-on-a-single-page)
