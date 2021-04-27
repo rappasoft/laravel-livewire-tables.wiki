@@ -1,5 +1,3 @@
- This wiki is a work in progress, if the titles are not links then it has not yet been completed.
-
   * [Home](https://github.com/rappasoft/laravel-livewire-tables/wiki)
   * [Installation & Configuration](https://github.com/rappasoft/laravel-livewire-tables/wiki/Installation-&-Configuration)
   * Usage
