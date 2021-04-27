@@ -25,7 +25,7 @@
   * Customizing
     * [Customizing the sort names](https://github.com/rappasoft/laravel-livewire-tables/wiki/Customizing-the-sort-names)
     * [Customizing the sort direction names](https://github.com/rappasoft/laravel-livewire-tables/wiki/Customizing-the-sort-direction-names)
-    * Customizing the filter names
+    * [Customizing the filter names}(https://github.com/rappasoft/laravel-livewire-tables/wiki/Customizing-the-filter-names)
     * Search box properties (debounce/lazy/defer)
     * Enabling polling to refresh
   * Display
