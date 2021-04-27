@@ -11,4 +11,4 @@ public function exportSelected()
 }
 ```
 
-See also 'Getting the selected keys' if you would just like access to the selected primary keys.
+See also [Getting the selected keys](https://github.com/rappasoft/laravel-livewire-tables/wiki/Getting-the-selected-keys) if you would just like access to the selected primary keys.
