@@ -9,7 +9,7 @@ The following documentation is if you want to overwrite that default formatting 
 If you would like to format the cell inline:
 
 ```php
-Column::make('Name')
+Column::make('Created On')
     ->sortable()
     ->format(function($value) {
         return timezone()->convertToLocal($value);
@@ -21,7 +21,7 @@ Column::make('Name')
 If you would like to render HTML from the format method, you may call `asHtml` on the column.
 
 ```php
-Column::make('Name')
+Column::make('Created On')
     ->sortable()
     ->format(function($value) {
         return '<strong>'.timezone()->convertToLocal($value).'</strong>';
