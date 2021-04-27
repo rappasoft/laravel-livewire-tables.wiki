@@ -26,7 +26,7 @@
     * [Customizing the sort names](https://github.com/rappasoft/laravel-livewire-tables/wiki/Customizing-the-sort-names)
     * [Customizing the sort direction names](https://github.com/rappasoft/laravel-livewire-tables/wiki/Customizing-the-sort-direction-names)
     * [Customizing the filter names](https://github.com/rappasoft/laravel-livewire-tables/wiki/Customizing-the-filter-names)
-    * Search box properties (debounce/lazy/defer)
+    * [Search box properties (debounce/lazy/defer)](https://github.com/rappasoft/laravel-livewire-tables/wiki/Search-box-properties-(debounce-lazy-defer))
     * Enabling polling to refresh
   * Display
     * Multiple tables on a single page
