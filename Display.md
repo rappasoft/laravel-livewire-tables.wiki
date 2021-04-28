@@ -1,4 +1,4 @@
-You can control the display of some of the components pieces with the following properties, this is good if you want the feature enabled but don't want it to show so that you can add your own custom one:
+You can control the display of some component pieces with the following properties:
 
 | Property | Default | Options | Usage |
 | -------- | ------- | ------- | ----- |
@@ -9,3 +9,4 @@ You can control the display of some of the components pieces with the following 
 | $showSorting | true | bool | Show the sorting pills |
 | $showFilters | true | bool | Show the filter pills |
 | $offlineIndicator | true | bool | Shows a red banner when there is no internet connection. |
+| $emptyMessage | No items found. Try narrowing your search. | string | Set the default empty message of the table |

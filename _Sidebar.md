@@ -28,3 +28,4 @@
     * [Enabling polling to refresh](https://github.com/rappasoft/laravel-livewire-tables/wiki/Enabling-polling-to-refresh)
   * [Display](https://github.com/rappasoft/laravel-livewire-tables/wiki/Display)
     * [Multiple tables on a single page](https://github.com/rappasoft/laravel-livewire-tables/wiki/Multiple-tables-on-a-single-page)
+    * [Customizing the per-page dropdown](https://github.com/rappasoft/laravel-livewire-tables/wiki/Setting-per-page-options)

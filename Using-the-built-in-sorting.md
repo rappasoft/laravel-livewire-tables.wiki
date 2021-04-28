@@ -1,6 +1,6 @@
 A column is either sortable or not.
 
-**Note:** Sorting columns are stackable, so if you click multiple column headers, then the query and sorting pills will reflect that.
+**Note:** Sorting columns are stackable, if you would like only a single column to be sorted at a time, set the `$singleColumnSorting` class property to `true`.
 
 For example:
 ```sql
