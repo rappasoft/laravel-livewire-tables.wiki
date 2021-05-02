@@ -15,6 +15,8 @@ public function deleteSelected()
 }
 ```
 
+### 2. Reset specific criteria
+
 You may at the end of your bulk action method reset specific parts of the UI with any of the following methods:
 
 ```php
