@@ -10,10 +10,11 @@ composer require rappasoft/laravel-livewire-tables
 
 Publishing assets are optional unless you want to customize this package.
 
+**Note:** I don't recommend you publishing the views unless you really need to change them, and if so, only keep the ones you are changing. Let the package display the rest.
+
 ``` bash
 php artisan vendor:publish --provider="Rappasoft\LaravelLivewireTables\LaravelLivewireTablesServiceProvider" --tag=livewire-tables-config
 
-// I don't recommend you publishing the views unless you really need to change them, and if so, only keep the ones you are changing. Let the package display the rest.
 php artisan vendor:publish --provider="Rappasoft\LaravelLivewireTables\LaravelLivewireTablesServiceProvider" --tag=livewire-tables-views
 
 php artisan vendor:publish --provider="Rappasoft\LaravelLivewireTables\LaravelLivewireTablesServiceProvider" --tag=livewire-tables-translations
