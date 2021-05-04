@@ -27,11 +27,19 @@ public function filters(): array
                 'yes' => 'Yes',
                 'no' => 'No',
             ]),
+        'verified' => Filter::make('E-mail Verified')
+            ->select([
+                '' => 'Any',
+                1 => 'Yes',
+                0 => 'No',
+            ]),
     ];
 }
 ```
 
 The keys of the options you supply will be validated on select to make sure they match one of the options on the backend, otherwise it will be changed to `null` for safety.
+
+String or integer keys are supported.
 
 ### 2. Specifying how that filter acts on the `query`.
 
@@ -48,4 +56,28 @@ public function query(): Builder
 
 As you can see we are just using the built-in Eloquent when method to check existence of our filter, and then apply the query.
 
-**Note:** `$this->getFilter('filter')` is a helper that amounts to `$this->filters['filter'] ?? null`.
+#### 2.1. Working with numeric keys:
+
+If your filter has numeric keys, you may run into issues when you have a key that equals zero.
+
+The Eloquent `when` method will treat your `0` key as false, and not interpret the query at all.
+
+You will have to explicitly check:
+
+```php
+public function query(): Builder
+{
+    $query = User::with('attributes', 'parent')
+        ->when($this->getFilter('email'), fn ($query, $email) => $email === 'yes' ? $query->whereNotNull('email') : $query->whereNull('email'));
+
+    if ($this->hasFilter('verified')) { // 0 will not return false
+        if ($this->getFilter('verified') === 1) {
+            $query = $query->whereNotNull('email');
+        } else {
+            $query = $query->whereNull('email');
+        }
+    }
+
+    return $query;
+}
+```
