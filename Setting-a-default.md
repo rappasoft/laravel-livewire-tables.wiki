@@ -1,4 +1,4 @@
-You can set a default filter by overriding the $filters property on the class using the same key you used to define your filters() method;
+You can set a default filter by overriding the `$filters` property on the component using the same key you used to define your `filters()` method;
 
 ```php
 public array $filters = [
