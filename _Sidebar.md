@@ -22,6 +22,7 @@
     * [Creating filters](https://github.com/rappasoft/laravel-livewire-tables/wiki/Creating-filters)
     * [The search filter](https://github.com/rappasoft/laravel-livewire-tables/wiki/The-search-filter)
     * [Custom filter view](https://github.com/rappasoft/laravel-livewire-tables/wiki/Custom-filter-view)
+    * [Setting a default](https://github.com/rappasoft/laravel-livewire-tables/wiki/Setting-a-default)
   * Customizing
     * [Customizing the sort names](https://github.com/rappasoft/laravel-livewire-tables/wiki/Customizing-the-sort-names)
     * [Customizing the sort direction names](https://github.com/rappasoft/laravel-livewire-tables/wiki/Customizing-the-sort-direction-names)
