@@ -8,5 +8,6 @@ You can control the display of some component pieces with the following properti
 | $showPagination | true | bool | Show the pagination when pagination is enabled |
 | $showSorting | true | bool | Show the sorting pills |
 | $showFilters | true | bool | Show the filter pills |
+| $showFilterDropdown | true | bool | Show the filter dropdown |
 | $offlineIndicator | true | bool | Shows a red banner when there is no internet connection. |
 | $emptyMessage | No items found. Try narrowing your search. | string | Set the default empty message of the table |
