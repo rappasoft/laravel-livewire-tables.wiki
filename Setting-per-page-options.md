@@ -14,4 +14,6 @@ public bool $perPageAll = true;
 
 This will add an `All` option to the end of the per-page dropdown.
 
+If you would like to set the default selection in the dropdown to something other than the first, set `$perPage` equal to an item in your `$perPageAccepted` array.
+
 For more options on configuring pagination and per-page see [Display](https://github.com/rappasoft/laravel-livewire-tables/wiki/Display).
