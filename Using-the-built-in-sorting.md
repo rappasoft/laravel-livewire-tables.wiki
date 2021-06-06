@@ -22,3 +22,10 @@ Column::make(__('Address'))
         return $query->orderBy(UserAttribute::select('address')->whereColumn('user_attributes.user_id', 'users.id'), $direction);
     })
 ```
+
+To set the default sort order that gets overwritten when someone clicks a column header, you can use these class properties (Available in v1.8 and above):
+
+```php
+public string $defaultSortColumn = 'name';
+public string $defaultSortDirection = 'desc';
+```
