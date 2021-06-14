@@ -11,3 +11,5 @@ protected string $pageName = 'users';
 // A unique name to identify the table in session variables
 protected string $tableName = 'users';
 ```
+
+**Note:** If you have multiple of the same table on the same page, they will inherit the same per page/pagination settings.
