@@ -2,6 +2,14 @@
 
 ----
 
+**However**, you can disable state for the tables and they will work independently without the query string, just know they will not retain their information on page load:
+
+```php
+protected $queryString = [];
+```
+
+----
+
 When adding multiple tables to the same page, you will have issues with per page and pagination as they use the same keys. You can customize these values on a per-table basis so Laravel knows which page your switching, and so the component knows which 'per page' to remember for each table:
 
 ```php
