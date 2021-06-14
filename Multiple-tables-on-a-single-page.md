@@ -1,4 +1,4 @@
-**Note: Multiple tables on a single page currently have many limitations, the only currently supported feature is pagination.**
+**Note: Multiple tables on a single page currently have many limitations with the state and query strings, the only currently supported feature is pagination as it is saved in the session. Multiple tables per page will work if there are no duplicate columns/filters/etc. between them.**
 
 ----
 
