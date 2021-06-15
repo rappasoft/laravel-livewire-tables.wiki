@@ -34,3 +34,11 @@ return [
     'theme' => 'tailwind',
 ];
 ```
+
+You must also make sure you have this Alpine style available globally:
+
+```css
+<style>
+    [x-cloak] { display: none !important; }
+</style>
+```
