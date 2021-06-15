@@ -2,7 +2,7 @@ Creating filters is not required, and the filters box will be hidden if none are
 
 To create filters, you return an array of `Filter` class objects from the `filters()` method.
 
-Currently, there is only one type of filter, and that is a select box.
+Currently, there are two types of filters: select box & date.
 
 There are two steps to making a filter:
 
@@ -33,11 +33,16 @@ public function filters(): array
                 1 => 'Yes',
                 0 => 'No',
             ]),
+         'date' => Filter::make('Date')
+            ->date([
+                'min' => now()->subYear()->format('Y-m-d'), // Optional
+                'max' => now()->format('Y-m-d') // Optional
+            ])
     ];
 }
 ```
 
-The keys of the options you supply will be validated on select to make sure they match one of the options on the backend, otherwise it will be changed to `null` for safety.
+When using the select box filter, the keys of the options you supply will be validated on select to make sure they match one of the options on the backend, otherwise it will be changed to `null` for safety.
 
 String or integer keys are supported.
 
