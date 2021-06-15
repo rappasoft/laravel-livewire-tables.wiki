@@ -39,6 +39,8 @@ return [
 ];
 ```
 
+## Other
+
 You must also make sure you have this Alpine style available globally:
 
 ```css
