@@ -1,3 +1,7 @@
+**Note:** This plugin assumes you already have [Laravel Livewire 2.x](https://laravel-livewire.com) and [Alpine.js 2.x](https://github.com/alpinejs/alpine) installed and configured in your project.
+
+----
+
 ## Installation
 
 You can install the package via composer:
