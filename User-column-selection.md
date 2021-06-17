@@ -1,0 +1,26 @@
+### This feature is available in v1.10 and above
+
+This feature is off by default.
+
+To enable this feature, add this property to your table:
+
+```php
+public bool $columnSelect = true;
+```
+
+You can exclude columns from the column selector list so that they can not be hidden:
+
+```php
+Column::make('email')
+    ->excludeFromSelectable(),
+```
+
+Working with custom row views:
+
+When working with custom row views, the column selector will hide the headers but will not know how to handle the cells. You can manually hide each cell depending on the column key like so:
+
+```php
+@if (!$columnSelect || ($columnSelect && $this->isColumnSelectEnabled('email')))
+    // This column is selected or column select is off
+@endif
+```
