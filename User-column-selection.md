@@ -24,3 +24,5 @@ When working with custom row views, the column selector will hide the headers bu
     // This column is selected or column select is off
 @endif
 ```
+
+**Note:** If you enable column select and then add new columns, they will be hidden by default.
