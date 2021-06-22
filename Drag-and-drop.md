@@ -14,6 +14,8 @@ In order for reordering to work, all rows have to be loaded to the page regardle
 
 ----
 
+**Note:** As of `v1.10.3`, the state of the table will be remembered instead of being wiped out and replaced when the user is done reordering so they can pick up where they left off.
+
 ### Setup
 
 First to use reordering, you must have a column on your table that handles the order of the rows. This can be called whatever you want, however you need to set the default sorting column and direction to that column for it to make sense:
