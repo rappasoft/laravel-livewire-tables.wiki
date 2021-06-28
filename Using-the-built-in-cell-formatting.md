@@ -32,7 +32,7 @@ Column::make('Created On')
 You could also return a view:
 
 ```php
-Column::make('Name')
+Column::make('Actions')
     ->sortable()
     ->format(function($value, $column, $row) {
         return view('admin.user.actions')->withUser($row);
