@@ -6,7 +6,7 @@ I.e. If you are not using `rowView()` in your table, the component will attempt 
 
 The following documentation is if you want to overwrite that default formatting functionality:
 
-If you would like to format the cell inline:
+### If you would like to format the cell inline:
 
 ```php
 Column::make('Created On')
@@ -29,7 +29,7 @@ Column::make('Created On')
     ->asHtml(),
 ```
 
-You could also return a view:
+### You could also return a view:
 
 ```php
 Column::make('Actions')
