@@ -2,7 +2,7 @@ You can control the display of some component pieces with the following properti
 
 | Property | Default | Options | Usage |
 | -------- | ------- | ------- | ----- |
-| $emptyMessage | No items found. Try narrowing your search. | string | Set the default empty message of the table |
+| $emptyMessage | No items found. Try narrowing your search. | string | Set the default empty message of the table. Translations can be controlled from the lang files. |
 | $hideBulkActionsOnEmpty | false | bool | Hide the bulk actions dropdown until items are selected |
 | $offlineIndicator | true | bool | Shows a red banner when there is no internet connection. |
 | $paginationEnabled | true | bool | Enable pagination or fetch all records with no pagination |
