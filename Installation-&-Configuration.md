@@ -43,6 +43,24 @@ return [
 ];
 ```
 
+## Tailwind Purge
+
+If you find that Tailwind's CSS purge is removing styles that are needed, you have to tell Tailwind to look for the table styles so it knows not to purge them.
+
+In your tailwind.config.js purge configuration:
+
+```js
+module.exports = {
+    mode: 'jit',
+    purge: [
+        ...
+        './vendor/rappasoft/laravel-livewire-tables/resources/views/tailwind/**/*.blade.php',
+    ],
+
+    ...
+};
+```
+
 ## Other
 
 You must also make sure you have this Alpine style available globally:
