@@ -1,5 +1,6 @@
   * [Home](https://github.com/rappasoft/laravel-livewire-tables/wiki)
   * [Installation & Configuration](https://github.com/rappasoft/laravel-livewire-tables/wiki/Installation-&-Configuration)
+  * [Commands](https://github.com/rappasoft/laravel-livewire-tables/wiki/Commands)
   * Usage
     * [Basic Example](https://github.com/rappasoft/laravel-livewire-tables/wiki/Basic-Example-Table)
     * [Advanced Example](https://github.com/rappasoft/laravel-livewire-tables/wiki/Advanced-Example-Table)
