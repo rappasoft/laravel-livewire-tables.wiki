@@ -10,3 +10,5 @@ public function query(): Builder
 ```
 
 The query is where you will append custom searching and filters later in the documentation. You should also eager load any relationships you need here as well.
+
+Make sure your query includes a column to be used as the [primary key](https://github.com/rappasoft/laravel-livewire-tables/wiki/Troubleshooting#4-if-you-are-getting-unexpected-row-results-after-filteringsearch-etc).
