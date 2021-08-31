@@ -4,9 +4,9 @@
 
 This feature is based on the [Livewire Sortable](https://github.com/livewire/sortable) plugin and is thereby limited to its features.
 
-**You must include have Livewire Sortable installed for this feature.**
+**You must have Livewire Sortable or Livewire Sortable.js installed for this feature.**
 
-Note: You may now also use [livewire-sortablejs](https://github.com/nextapps-be/livewire-sortablejs) which is based on Sortable.js instead of Shopify's sortable package. The API's are the same, just choose your package's CDN link.
+**Note: You may now also use [livewire-sortablejs](https://github.com/nextapps-be/livewire-sortablejs) which is based on Sortable.js instead of Shopify's sortable package. The API's are the same, just choose your package's CDN link.**
 
 ----
 
