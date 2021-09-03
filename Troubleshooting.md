@@ -22,3 +22,11 @@ If you are still having the issue, proceed to make a discussion or issue request
 Make sure your query returns a column that is being used as the primary key for the row. By default, it looks for the `id` column but you can set it using the `$primaryKey` property.
 
 Livewire uses this as the `wire:key` to know which rows to keep and remove during its dom-diffing.
+
+### 5. Enable debugging
+
+If you would like to dump the contents of the filters above the table you may enable this flag:
+
+```php
+public bool $dumpFilters = true;
+```
