@@ -36,5 +36,6 @@
     * [Customizing the per-page dropdown](https://github.com/rappasoft/laravel-livewire-tables/wiki/Setting-per-page-options)
     * [Customizing table rows and cells](https://github.com/rappasoft/laravel-livewire-tables/wiki/Customizing-table-rows-and-cells)
     * [Working with modals](https://github.com/rappasoft/laravel-livewire-tables/wiki/Working-with-modals)
+    * [Dark Mode](https://github.com/rappasoft/laravel-livewire-tables/wiki/Dark-Mode)
 * [Drag and Drop Reordering](https://github.com/rappasoft/laravel-livewire-tables/wiki/Drag-and-drop)
 * [Troubleshooting](https://github.com/rappasoft/laravel-livewire-tables/wiki/Troubleshooting)
