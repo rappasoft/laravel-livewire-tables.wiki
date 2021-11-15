@@ -1,1 +1,1 @@
-# The documentation has moved [here](https://rappasoft.github.io/laravel-livewire-tables-docs/).
+# The documentation has moved [here](https://rappasoft.com/docs/laravel-livewire-tables).
